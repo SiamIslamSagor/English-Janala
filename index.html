@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Janala</title>
+    <link rel="shortcut icon" type="image/png" href="./assets/logo.png?v=1">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <!-- daisy -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+
+</head>
+<body>
+    <nav class="flex justify-between items-center p-2 bg-white shadow-md px-4 md:px-16 ">
+        <div class="left flex items-center ">
+            <a href="#" class="logo left flex items-center " "><span>  English</span> <span>  <img src="assets/logo.png" alt=""></span>জানালা</a>
+        </div>
+        <div class="right flex items-center gap-2 md:gap-6 text-[#422AD5] font-semibold">
+            <a href="#faq" class="nav-link flex items-center gap-1 px-5 py-2 border border-[#422AD5] rounded-sm">
+                <img src="assets/fa-circle-question.png" alt="">FAQ
+            </a>
+            <a href="#learn" class="nav-link flex items-center gap-1 px-5 py-2 border border-[#422AD5] rounded-sm">
+                <img src="assets/fa-book-open.png" alt="">Learn
+            </a>
+            <a href="#" class="nav-link flex items-center gap-1 px-5 py-2 border border-[#422AD5] rounded-sm">
+                <img src="assets/fa-arrow-right-from-bracket.png" alt="">Logout
+            </a>
+        </div>
+    </nav>
+
+
+    <section class="section-1 flex flex-col-reverse md:flex-row justify-between items-center w-full px-20 ">
+        
+        <div class="left space-y-4 flex-1">
+            <h1 class="text-5xl"><span class="text-[#00BCFF]  font-bold">English</span>  is Easy</h1>
+            <p class="text-2xl font-semibol text-[#18181B80]">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে অন্য একটি Level এ</p>
+            <form action="" class="flex flex-col gap-4 mt-6">
+                <input type="text" placeholder="Enter Your name" class="border w-1/2 border-[#422AD5] rounded-sm px-4 py-2">
+                <input type="password" placeholder="Enter Your Password" class="border w-1/2 border-[#422AD5] rounded-sm px-4 py-2">
+                <button class="getStarted bg-[#422AD5] text-white rounded-sm px-4 py-2 w-[114px]">Get Started</button>
+
+            </form>
+
+        </div>
+        <div class="right flex-1">
+            <img src="assets/hero-student.png" alt="">
+
+        </div>
+
+    </section>
+
+
+    <section id="learn" class="learn-vocab flex flex-col items-center justify-center my-10 ">
+        <h1 class="text-4xl font-bold"><span class="text-[#00BCFF]">Let's </span>Learn Vocabularies</h1>
+
+
+        <div class="lesson-container bg-[#F8F8F8] flex flex-wrap gap-5 justify-center items-center my-10">
+
+<!-- Lesson cards will be dynamically inserted here -->  
+        </div>
+     
+    </section>
+
+
+    <!-- words by lesson section -->
+
+    <section class="words-section my-10  m-10">
+        <div id="word-container" class="grid grid-cols-3 p-4 gap-5 justify-center items-center">
+            <!-- words will be added here -->
+        </div>
+    </section>
+
+
+    <!-- Open the modal using ID.showModal() method -->
+<!-- <button class="btn" onclick="my_modal_5.showModal()">open modal</button> -->
+<dialog id="showWordDetails" class="modal modal-bottom sm:modal-middle">
+  <div class="modal-box" >
+    <div id="modal-content">
+
+    </div>
+    
+
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button class="btn !text-white !bg-[#422AD5] rounded-md">Complete Learning</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+
+
+
+
+  <div id="faq" class="w-full  p-6 bg-white rounded-2xl shadow-lg flex flex-col justify-center items-center mt-10 mx-auto">
+    <h2 class="text-4xl font-bold mb-6 text-center"> <span class="text-[#00BCFF]">Frequently</span>  Asked Questions</h2>
+
+    <div class="space-y-4 min-w-[80vw]">
+      <!-- FAQ Item -->
+      <div class=" rounded-lg overflow-hidden">
+        <button 
+          class="w-full flex justify-between items-center p-4 text-left font-medium hover:bg-gray-50"
+          onclick="toggleFAQ(1)"
+        >
+          <span>How can I start learning English on this website?</span>
+          <span id="icon-1" class="text-xl">+</span>
+        </button>
+        <div id="answer-1" class="hidden p-4 border-t text-gray-600">
+          You can start by exploring our beginner lessons, interactive exercises, and quizzes. We also offer structured courses to guide you step by step.
+        </div>
+      </div>
+
+      <!-- FAQ Item -->
+      <div class="  rounded-lg overflow-hidden">
+        <button 
+          class="w-full flex justify-between items-center p-4 text-left font-medium hover:bg-gray-50"
+          onclick="toggleFAQ(2)"
+        >
+          <span>How can I contact support?</span>
+          <span id="icon-2" class="text-xl">+</span>
+        </button>
+        <div id="answer-2" class="hidden p-4 border-t text-gray-600">
+          You can reach us via email at support@englishJanala.com or through live chat.
+        </div>
+      </div>
+
+      <!-- FAQ Item -->
+      <div class=" rounded-lg overflow-hidden">
+        <button 
+          class="w-full flex justify-between items-center p-4 text-left font-medium hover:bg-gray-50"
+          onclick="toggleFAQ(3)"
+        >
+          <span>Do you offer team discounts?</span>
+          <span id="icon-3" class="text-xl">+</span>
+        </button>
+        <div id="answer-3" class="hidden p-4 border-t text-gray-600">
+          Yes! We offer discounts for teams of 5 or more members.
+        </div>
+      </div>
+      <div class="rounded-lg overflow-hidden">
+        <button 
+          class="w-full flex justify-between items-center p-4 text-left font-medium hover:bg-gray-50"
+          onclick="toggleFAQ(3)"
+        >
+          <span>Can I take IELTS prep if i enroll the course?</span>
+          <span id="icon-3" class="text-xl">+</span>
+        </button>
+        <div id="answer-3" class="hidden p-4 border-t text-gray-600">
+          TBH, NO ! You just can learn some hundreds of vocabularies ! But we are planning to add IELTS prep course in future. 
+        </div>
+      </div>
+      <div class=" rounded-lg overflow-hidden">
+        <button 
+          class="w-full flex justify-between items-center p-4 text-left font-medium hover:bg-gray-50"
+          onclick="toggleFAQ(5)"
+        >
+          <span>Do you offer Certificate after completing course</span>
+          <span id="icon-5" class="text-xl">+</span>
+        </button>
+        <div id="answer-5" class="hidden p-4 border-t text-gray-600">
+          Yes! We offer certificate after successfully completing the course.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  
+
+
+   <footer>
+
+    <div class="footer p-10 bg-[#422AD5] text-white grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div>
+          <span class="footer-title text-2xl font-bold">Services</span> 
+          <a class="link link-hover">Branding</a> 
+          <a class="link link-hover">Design</a> 
+          <a class="link link-hover">Marketing</a> 
+          <a class="link link-hover">Advertisement</a>
+        </div> 
+        <div>
+          <span class="footer-title text-2xl font-bold">Company</span> 
+          <a class="link link-hover">About us</a> 
+          <a class="link link-hover">Contact</a> 
+          <a class="link link-hover">Jobs</a> 
+          <a class="link link-hover">Press kit</a>
+        </div> 
+        <div>
+          <span class="footer-title text-2xl font-bold">Legal</span> 
+          <a class="link link-hover">Terms of use</a> 
+          <a class="link link-hover">Privacy policy</a> 
+          <a class="link link-hover">Cookie policy</a>
+        </div>
+      </div>
+      <div class="text-center p-4 bg-[#422AD5] text-white">
+        © 2024 English Janala. All rights reserved.
+      </div>
+   </footer>
+  
+    
+
+  
+    
+
+ <script src="script.js"></script>
+</body>
+</html>
